@@ -1,12 +1,12 @@
 Here are the links to each logbooks :  
 
 
-[Feiyang Yin]()
+[Feiyang Yin](https://github.com/adrienpaysant/LeonidasProject/wiki/FeiyangYin_Logbook)
 
-[Yu Xiang Li]()
+[Yu Xiang Li](https://github.com/adrienpaysant/LeonidasProject/wiki/YuXiangLi_Logbook)
 
-[Jules Lamy]()
+[Jules Lamy](https://github.com/adrienpaysant/LeonidasProject/wiki/JulesLamy_Logbook)
 
-[Théo Bedez]()
+[Théo Bedez](https://github.com/adrienpaysant/LeonidasProject/wiki/TheoBedez_Logbook)
 
-[Adrien Paysant]()
+[Adrien Paysant](https://github.com/adrienpaysant/LeonidasProject/wiki/AdrienPaysant_Logbook)
