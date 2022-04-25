@@ -2,9 +2,9 @@ Welcome to the LeonidasProject wiki!
 
 Here you have : 
 
--[Logbooks]()
+-[Logbooks](https://github.com/adrienpaysant/LeonidasProject/wiki/Logbooks)
 
--[User's Guide]()
+-[User's Guide](https://github.com/adrienpaysant/LeonidasProject/wiki/UserGuide)
 
 -[Report]()
 
