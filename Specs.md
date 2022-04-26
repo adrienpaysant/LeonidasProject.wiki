@@ -1,1 +1,11 @@
 here are the specs
+
+Needs : 
+
+-use pre-recorded wireshark captures & display them in qt
+
+-need to do it for 4G and prepare for a possible 5G implementation
+
+-it requires an abstraction class to be flexible in displaying data
+
+-record our own data
