@@ -6,7 +6,7 @@ Update in Git Wiki (specs/mockups page creation)
 
 creating issues (code based & others)
 
-writing specs
+writing specs (till the end)
 
 ### 25/04/2022
 
