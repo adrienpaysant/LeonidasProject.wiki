@@ -12,6 +12,8 @@ it requires an abstraction class to be flexible in displaying data
 
 - [ ] design a user interface (show relevents information for 4G data frames)
 
+- [ ] Implement this interface in Qt
+
 - [ ] created data models in cpp (Qt) to handle 4G data
 
 - [ ] Analyse 4G data frames with existing tools
