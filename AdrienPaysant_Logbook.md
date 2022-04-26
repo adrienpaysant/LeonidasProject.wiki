@@ -1,6 +1,10 @@
 Welcome on my logbook !
 
-## 25/04/2022
+### 26/04/2022
+
+Update in Git Wiki (specs/mockups page creation)
+
+### 25/04/2022
 
 Creation of git + creating wiki [#3](https://github.com/adrienpaysant/LeonidasProject/issues/3)
 
