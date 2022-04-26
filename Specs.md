@@ -2,10 +2,16 @@ here are the specs
 
 Needs : 
 
--use pre-recorded wireshark captures & display them in qt
+- [ ] use pre-recorded wireshark captures & display them in qt
 
--need to do it for 4G and prepare for a possible 5G implementation
+need to do it for 4G and prepare for a possible 5G implementation 
 
--it requires an abstraction class to be flexible in displaying data
+it requires an abstraction class to be flexible in displaying data
 
--record our own data
+- [ ] record our own data
+
+- [ ] design a user interface (show relevents information for 4G data frames)
+
+- [ ] created data models in cpp (Qt) to handle 4G data
+
+- [ ] Analyse 4G data frames with existing tools
