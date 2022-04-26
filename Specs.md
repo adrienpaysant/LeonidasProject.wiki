@@ -21,3 +21,5 @@ it requires an abstraction class to be flexible in displaying data
 # Nice to have
 
 - [ ] Being able to throw 5G frames in our app
+
+- [ ] Use a realtime datastream
