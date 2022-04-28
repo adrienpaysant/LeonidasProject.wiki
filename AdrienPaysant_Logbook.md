@@ -1,5 +1,10 @@
 Welcome on my logbook !
 
+### 28/04/2022
+
+add missing members to git repo
+
+
 ### 26/04/2022
 
 Update in Git Wiki (specs/mockups page creation)
