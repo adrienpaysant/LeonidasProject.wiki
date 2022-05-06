@@ -6,6 +6,6 @@ The coding work will not be reported in this section.
 
 #### [Recording Data from a Device](https://github.com/adrienpaysant/LeonidasProject/wiki/How-To-Record-From-a-Device)
 
-#### [Class Diagram]((https://github.com/adrienpaysant/LeonidasProject/wiki/ClassDiagram)
+#### [Class Diagram](https://github.com/adrienpaysant/LeonidasProject/wiki/ClassDiagram)
 
-#### [Use Case]((https://github.com/adrienpaysant/LeonidasProject/wiki/UseCase)
+#### [Use Case](https://github.com/adrienpaysant/LeonidasProject/wiki/UseCase)
