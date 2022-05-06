@@ -43,8 +43,10 @@ UPLINK / DOWNLINK SUBFRAME CONFIGURATIONS FOR LTE TDD (TD-LTE)
 ![img](image/Data-Frames-Analyze/1651828973666.png)
 
 Where:
-    D is a subframe for downlink transmission
-    S is a "special" subframe used for a guard time
-    U is a subframe for uplink transmission
+    D is a subframe for downlink transmission.
+    S is a "special" subframe used for a guard time.
+
+
+    U is a subframe for uplink transmission.
 
 The frame and subframe structure used within LTE provides the data synchronisation and organisation required to enable it to be transferred in a logical and ordered fashion.
