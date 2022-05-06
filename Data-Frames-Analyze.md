@@ -1,4 +1,3 @@
-
 LTE data is carried in frames and subframes.
 
 Using frames and subframes enables the data to be synchronised enabling the radio network to be able to handle the data correctly.
@@ -14,22 +13,22 @@ The two types of LTE frame structure are:
 
 The basic type 1 LTE frame has an overall length of 10 ms. This is then divided into a total of 20 individual slots. LTE Subframes then consist of two slots - in other words there are ten LTE subframes within a frame.
 
-![](image/Data-Frames-Analyze/1651828517491.png)
+<p><img src="image/Data-Frames-Analyze/1651828517491.png" alt="1" width="400" /></p>
 
 As LTE FDD is full duplex system, means both the downlink and uplink transmission happens at the same time at different frequencies.
 
-![](image/Data-Frames-Analyze/1651829407931.png)
-
+<p><img src="image/Data-Frames-Analyze/1651829407931.png" width="550"></p>
 
 ## Type 2 LTE Frame Structure
 
 The frame structure for the type 2 frames used on LTE TDD is somewhat different. The 10 ms frame comprises two half frames, each 5 ms long. The LTE half-frames are further split into five subframes, each 1ms long.
 
-![](image/Data-Frames-Analyze/1651828860264.png)
+<p><img src="image/Data-Frames-Analyze/1651828860264.png" alt="1" width="400" /></p>
+
 
 In TDD, the transmission is divided into time domain, means at one moment of time either downlink subframe is transmitted or uplink.
 
-![](image/Data-Frames-Analyze/1651829416359.png)
+<p><img src="image/Data-Frames-Analyze/1651829416359.png" width="550"></p>
 
 
 The subframes may be divided into standard subframes of special subframes. The special subframes consist of three fields;
@@ -51,8 +50,8 @@ UPLINK / DOWNLINK SUBFRAME CONFIGURATIONS FOR LTE TDD (TD-LTE)
 ![img](image/Data-Frames-Analyze/1651828973666.png)
 
 * Where:
-      D is a subframe for downlink transmission.
-      S is a "special" subframe used for a guard time.
-      U is a subframe for uplink transmission.
+  D is a subframe for downlink transmission.
+  S is a "special" subframe used for a guard time.
+  U is a subframe for uplink transmission.
 
 The frame and subframe structure used within LTE provides the data synchronisation and organisation required to enable it to be transferred in a logical and ordered fashion.
