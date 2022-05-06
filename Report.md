@@ -10,4 +10,4 @@ The coding work will not be reported in this section.
 
 #### [Use Case]()
 
-[[image/random.png]]
+[[images/random.png]]
