@@ -24,3 +24,8 @@ it requires an abstraction class to be flexible in displaying data
 - [ ] Being able to throw 5G frames in our app
 
 - [ ] Use a realtime datastream
+
+
+# Objectives diagram (from teacher)
+
+[[images/objectives.png]]
