@@ -16,12 +16,20 @@ The basic type 1 LTE frame has an overall length of 10 ms. This is then divided 
 
 ![](image/Data-Frames-Analyze/1651828517491.png)
 
+As LTE FDD is full duplex system, means both the downlink and uplink transmission happens at the same time at different frequencies.
+
+![](image/Data-Frames-Analyze/1651829407931.png)
+
 
 ## Type 2 LTE Frame Structure
 
 The frame structure for the type 2 frames used on LTE TDD is somewhat different. The 10 ms frame comprises two half frames, each 5 ms long. The LTE half-frames are further split into five subframes, each 1ms long.
 
 ![](image/Data-Frames-Analyze/1651828860264.png)
+
+In TDD, the transmission is divided into time domain, means at one moment of time either downlink subframe is transmitted or uplink.
+
+![](image/Data-Frames-Analyze/1651829416359.png)
 
 
 The subframes may be divided into standard subframes of special subframes. The special subframes consist of three fields;
