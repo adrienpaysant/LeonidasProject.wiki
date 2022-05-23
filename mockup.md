@@ -7,6 +7,8 @@ Here the mockup's page 👍
 
 3 - main displaying window that shows various visuals ?
 
+4 - about system that shows the authors and the name of the school
+
 Here is the main mockup : 
 
 
