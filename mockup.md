@@ -13,3 +13,14 @@ Here is the main mockup :
 
 
 [[images/mock_main.png]]
+
+
+in blue : data information display
+
+orange : main menu bar
+
+darkblue : open button -> to open new PCAP file
+
+brown : close the current PCAP file
+
+faded green : displaying about page 
